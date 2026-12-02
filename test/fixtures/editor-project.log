@@ -1,0 +1,122 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 80180)
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 31797 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+[Licensing::Module] Error: Access token is unavailable; failed to update
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-projectPath
+D:\Games\Food Truck\Food Truck
+Successfully changed project path to: D:\Games\Food Truck\Food Truck
+D:/Games/Food Truck/Food Truck
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+Begin MonoManager ReloadAssembly
+Scripting: successfully reloaded assembly
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure ScriptAssemblies
+WorkingDir: D:/Games/Food Truck/Food Truck
+[2507/2515  6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\_Project\Scenes\NPC Test\Scripts\AI\NavMesh Utility\NavMeshUtility.cs(20,68): warning CS0618: 'NNConstraint' is obsolete: 'Use NearestNodeConstraint struct instead. Check the upgrade guide for version 5.4 for more info.'
+
+Assets\_Project\Scripts\UI\PlayerMenu\PlayerMenuUI.cs(4,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated.
+
+Assets\_Project\Scripts\Gameplay\Orders.cs(31,13): error CS0103: The name 'orderQueue' does not exist in the current context
+
+Assets\_Project\Scripts\Gameplay\Orders.cs(31,13): error CS0103: The name 'orderQueue' does not exist in the current context
+
+*** Tundra build failed (2.13 seconds), 3 items updated, 1315 evaluated
+Native extension for WindowsStandalone target not found
+[Odin] UnityEngine.EntityId.MagicVersion was not found in the current version, but it is expected.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+Sirenix.Utilities.Editor.OdinEntityId:.cctor () (at C:/Sirenix/Sirenix Solution/Sirenix.Utilities.Editor/Misc/OdinEntityId.cs:105)
+Sirenix.OdinInspector.Editor.Internal.OVDFFileWatcher:.cctor () (at C:/Sirenix/Sirenix Solution/Sirenix.OdinInspector.Editor/TypeDesigner/Internal/Editor/Windows/OVDFFileWatcher.cs:75)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.ReadOnlySpan`1<intptr>)
+
+(Filename: C:/Sirenix/Sirenix Solution/Sirenix.Utilities.Editor/Misc/OdinEntityId.cs Line: 105)
+
+<b><color=#cc3333>MCP-FOR-UNITY</color></b>: Client handler error: Cannot access a disposed object.
+Object name: 'System.Net.Sockets.NetworkStream'.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+MCPForUnity.Editor.Helpers.McpLog:Error (string,bool) (at ./Library/PackageCache/com.coplaydev.unity-mcp@13fb3ee12774/Editor/Helpers/McpLog.cs:50)
+System.Threading.Tasks.Task`1<AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>>:TrySetResult (AiEditorToolsSdk.Domain.Core.Results.Result`2<SuperProxyClientV1Namespace.ModelListFullResponse, AiEditorToolsSdk.Domain.Core.Errors.ApiError>)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,bool)
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback ()
+
+(Filename: ./Library/PackageCache/com.coplaydev.unity-mcp@13fb3ee12774/Editor/Helpers/McpLog.cs Line: 50)
+
+Duplicate GameAssetID with GUID 0dcc4773-f6f5-4aca-b1c0-3f3ab4db6b32 found in AssetDatabaseSO.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+AssetDatabaseSO:OnFirstLoad () (at Assets/_Project/Scripts/Gameplay/Game Systems/Asset Database/AssetDatabaseSO.cs:29)
+AssetDatabaseCollection:Awake () (at Assets/_Project/Scripts/Gameplay/Game Systems/Asset Database/AssetDatabaseCollection.cs:12)
+UnityEngine.Object:Instantiate<UnityEngine.GameObject> (UnityEngine.GameObject)
+
+[Assets/_Project/Scripts/Foundation/O2/Initialization Context/InitializationContext.cs line 19]
+
+Duplicate GameAssetID with GUID 7b2e94aa-03c1-4d6e-9f1a-55aa01b2c3d4 found in AssetDatabaseSO.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Debug:LogWarning (object)
+AssetDatabaseSO:OnFirstLoad () (at Assets/_Project/Scripts/Gameplay/Game Systems/Asset Database/AssetDatabaseSO.cs:29)
+
+[Assets/_Project/Scripts/Foundation/O2/Initialization Context/InitializationContext.cs line 19]
+
+Renderer 'UCX_SM_WorkTable_01c_LOD0' is registered with more than one LODGroup ('Tepsi (1)' and 'Tepsi').
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.EditorApplication:Internal_RestoreLastOpenedScenes ()
+
+[C:\build\output\unity\unity\Runtime\Graphics\LOD\LODGroupManager.cpp line 304]
+
+Food Truck shell: menu grown in 5.0 s (was: FileNotFoundException: Could not find file "D:\Games\menu.qsave")
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FoodTruck.Shell:Backdrop () (at Assets/Scripts/Shell.cs:191)
+
+(Filename: Assets/Scripts/Shell.cs Line: 191)
+
+NullReferenceException: Object reference not set to an instance of an object
+FoodTruck.Player:Update () (at Assets/Scripts/Player.cs:42)
+
+(Filename: Assets/Scripts/Player.cs Line: 42)
+
+NullReferenceException: Object reference not set to an instance of an object
+FoodTruck.Player:Update () (at Assets/Scripts/Player.cs:42)
+
+(Filename: Assets/Scripts/Player.cs Line: 42)
+
+InvalidOperationException: Collection was modified; enumeration operation may not execute.
+  at System.Collections.Generic.List`1+Enumerator[T].MoveNextRare () [0x00013] in <a8858c8db8794c73aac95c6a07c9f981>:0
+  at FoodTruck.Orders.Tick () [0x0002a] in D:\Games\Food Truck\Food Truck\Assets\Scripts\Orders.cs:77
+  at FoodTruck.GameLoop.Update () [0x00010] in D:\Games\Food Truck\Food Truck\Assets\Scripts\GameLoop.cs:20
+
+Assertion failed: Mismatched state in DefaultScenario, was Stopping but expected Idle
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Debug:LogAssertion (object)
+FoodTruck.Scenario:Expect (FoodTruck.State) (at Assets/Scripts/Scenario.cs:88)
+
+(Filename: Assets/Scripts/Scenario.cs Line: 88)
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[2507/2515  3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+*** Tundra build success (3.68 seconds), 3 items updated, 2518 evaluated
+Scripting: successfully reloaded assembly

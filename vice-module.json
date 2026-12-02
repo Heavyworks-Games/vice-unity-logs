@@ -1,0 +1,22 @@
+{
+  "id": "unity-logs",
+  "name": "Unity Logs",
+  "version": "0.1.0",
+  "description": "Follows your Unity Editor.log and Player.log: compile errors, exceptions and crashes grouped like the Console, with clickable stacks, a card when scripts don't compile, and tools for AI agents.",
+  "author": "HeavyWorks Games",
+  "icon": "icon.svg",
+  "repository": "https://github.com/Heavyworks-Games/vice-unity-logs",
+  "backend": "backend.js",
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Unity Logs"
+  },
+  "titlebar": {
+    "title": "Unity Logs"
+  },
+  "permissions": ["filesystem", "notifications", "terminal"],
+  "uses": ["agent-tools", "unity"],
+  "engines": {
+    "vice": ">=0.1.0"
+  }
+}

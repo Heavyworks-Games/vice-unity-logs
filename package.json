@@ -1,0 +1,16 @@
+{
+  "name": "vice-unity-logs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unity Editor / Player log watcher module for Vice.",
+  "license": "UNLICENSED",
+  "author": "HeavyWorks Games",
+  "main": "backend.js",
+  "scripts": {
+    "test": "node --test",
+    "real": "node testkit/run-real.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

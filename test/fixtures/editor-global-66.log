@@ -1,0 +1,15 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 80180)
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+Date: 2026-12-02T07:36:35Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-projectPath
+D:\Games\Food Truck\Food Truck
+Successfully changed project path to: D:\Games\Food Truck\Food Truck
+D:/Games/Food Truck/Food Truck
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-thread-allocator-block-size=16777216"
+*********************************
+Logs moved to project-relative Editor.log file, and subsequent logs will only be written to this file. See:
+D:/Games/Food Truck/Food Truck/Logs/Editor.log

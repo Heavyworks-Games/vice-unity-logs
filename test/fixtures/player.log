@@ -1,0 +1,59 @@
+Mono path[0] = 'D:/Builds/Food Truck/Food Truck_Data/Managed'
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[Subsystems] Discovering subsystems at path D:/Builds/Food Truck/Food Truck_Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+
+Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'BloomPostProcessPass'). PostProcessing render passes will not execute.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+
+Food Truck shell: menu grown in 0.5 s, cache 73 KB (was: FileNotFoundException: Could not find file "C:\Users\player\AppData\LocalLow\HeavyWorks\Food Truck\menu.qsave")
+UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+FoodTruck.Unity.Game:Backdrop()
+System.Threading.Tasks.Task:Execute()
+
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Block/Cover/SM_StorageCart_A/Box0"
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <a8858c8db8794c73aac95c6a07c9f981>:0
+  at JetTech.UI.Menu.MenuCameraRig.Cut (System.Int32 index) [0x00007] in <43f90f8f15674115ad7c5ecb9851bb75>:0
+  at JetTech.UI.Menu.MenuCameraRig.Next () [0x0001a] in <43f90f8f15674115ad7c5ecb9851bb75>:0
+  at UnityEngine.UIElements.UIElementsRuntimeUtilityNative.UpdatePanels () [0x00009] in <f5c45ea89fd74ea9926f6c2bcdc119e4>:0
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <a8858c8db8794c73aac95c6a07c9f981>:0
+  at JetTech.UI.Menu.MenuCameraRig.Cut (System.Int32 index) [0x00007] in <43f90f8f15674115ad7c5ecb9851bb75>:0
+  at JetTech.UI.Menu.MenuCameraRig.Next () [0x0001a] in <43f90f8f15674115ad7c5ecb9851bb75>:0
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Crash!!!
+SymInit: Symbol-SearchPath: '.;D:\Builds\Food Truck;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'player'
+OS-Version: 10.0.0
+D:\Builds\Food Truck\Food Truck.exe:Food Truck.exe (00007FF74C8B0000), size: 679936 (result: 0), SymType: '-exported-', PDB: 'D:\Builds\Food Truck\Food Truck.exe', fileVersion: 6000.6.7.10087
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FFCDEFD0000), size: 2539520 (result: 0), SymType: '-exported-', PDB: 'C:\WINDOWS\SYSTEM32\ntdll.dll', fileVersion: 10.0.26100.9974
+
+========== OUTPUTTING STACK TRACE ==================
+
+0x00007FFCDC41569A (KERNELBASE) RaiseException
+0x00007FFCD8F7AAE8 (dxgi) ApplyCompatResolutionQuirking
+0x00007FFCD8F7A339 (dxgi) ApplyCompatResolutionQuirking
+0x00007FFC6A1B2C3D (UnityPlayer) UnityMain
+C:\Windows\System32\msdmo.dll:msdmo.dll (00007FFCB5B20000), size: 57344 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+0x00007FFC6A1B2C3D (UnityPlayer) UnityMain
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/player/AppData/Local/Temp/HeavyWorks/Food Truck/Crashes
